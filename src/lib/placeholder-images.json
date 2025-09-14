@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "route-map",
+      "description": "A placeholder map image for a planned route.",
+      "imageUrl": "https://picsum.photos/seed/route-map/600/400",
+      "imageHint": "route map"
+    }
+  ]
+}
